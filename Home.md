@@ -1,5 +1,5 @@
 # 目录
 ## Ruby
-#### [元编程](ruby_metaProgramming.md)
+#### [元编程](https://github.com/pumpkin2011/note/blob/master/ruby_metaProgramming.md)
 #### [Ruby源码解析](ruby_rubyUnderAMicroscope.md)
 ## Node
