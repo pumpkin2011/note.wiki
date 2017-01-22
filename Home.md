@@ -1,3 +1,3 @@
 ## [Ruby](Ruby)
-## Node
-## Python(Python)
+## [Node](Node)
+## [Python](Python)
