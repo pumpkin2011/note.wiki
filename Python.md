@@ -1,0 +1,1 @@
+[简明Python教程(a byte of python)](../blob/master/python/a_byte_of_python.md)
