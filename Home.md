@@ -1,1 +1,3 @@
-Welcome to the note wiki!
+## [Ruby](Ruby)
+## Node
+## Python(Python)
