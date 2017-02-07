@@ -1,3 +1,3 @@
 - [Tool](../blob/master/common/tool.md)
 - Commands
-  - [cURL](../blob/master/common/commands/curl.md)
+  - [cURL](../blob/master/common/command/curl.md)
