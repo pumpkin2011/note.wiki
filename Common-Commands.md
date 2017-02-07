@@ -1,1 +1,0 @@
-- [cURL](../blob/master/comcommands/curl.md)
